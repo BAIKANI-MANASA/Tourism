@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HOME PAGE */
+.hero {
+    height: 100vh;
+    background: url("images/bg.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+
+
+.overlay h1 {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+/* Get Started Button */
+.start-btn {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    background-color: darkblue;
+}
+
+/* PLACES PAGE */
+.places {
+    display: none;
+    min-height: 100vh;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+/* Back Button */
+.back-btn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px 10px 0 0;
+}
+
+.card h2 {
+    margin: 10px 0;
+}
+
+.card p {
+    padding: 0 15px 20px;
+}
+
+/* HOME PAGE */
+.hero {
+    height: 100vh;
+    background-image: url("https://media.istockphoto.com/id/477372378/photo/travel-collage-world-images.jpg?s=612x612&w=0&k=20&c=f58flJv08W5A9NAn2t4XFmd8Z_T2UwNc8dPdK-xkxc8=");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+
+.overlay {
+    width: 100%;
+    text-align: center;
+    padding-bottom: 50px;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.details {
+    display: none;
+    min-height: 100vh;
+    background: #f4f4f4;
+    padding: 40px;
+    text-align: center;
+}
+
+.details img {
+    width: 60%;
+    max-width: 500px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.details p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+}
+

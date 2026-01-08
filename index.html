@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tourism App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME SECTION -->
+<div class="hero" id="home">
+    <div class="overlay">
+        <h1>Explore the World</h1>
+        <button class="start-btn" onclick="showPlaces()">Get Started</button>
+    </div>
+</div>
+
+<!-- PLACES SECTION -->
+<div class="places" id="places">
+    <div class="cards">
+
+        <div class="card" onclick="showDetails('taj')">
+            <img src="https://thumbs.dreamstime.com/b/taj-mahal-sunset-light-agra-india-72653577.jpg">
+            <h2>Taj Mahal</h2>
+            <p>Iconic symbol of love located in Agra, India.</p>
+        </div>
+
+        <div class="card" onclick="showDetails('paris')">
+            <img src="https://media.istockphoto.com/id/635758088/photo/sunrise-at-the-eiffel-tower-in-paris-along-the-seine.jpg?s=612x612&w=0&k=20&c=rdy3aU1CDyh66mPyR5AAc1yJ0yEameR_v2vOXp2uuMM=">
+            <h2>Paris</h2>
+            <p>City of love, famous for Eiffel Tower.</p>
+        </div>
+
+        <div class="card" onclick="showDetails('bali')">
+            <img src="https://t4.ftcdn.net/jpg/03/99/76/67/360_F_399766792_yo0SPBzuwGqDpdJQ8eAYqGrIeackWI8L.jpg">
+            <h2>Bali</h2>
+            <p>Beautiful island known for beaches and temples.</p>
+        </div>
+
+        <div class="card" onclick="showDetails('london')">
+            <img src="https://media.istockphoto.com/id/1388339818/photo/a-classic-red-telephone-booth-in-front-of-the-big-ben-clocktower-in-london.jpg?s=612x612&w=0&k=20&c=gT4YX-hWMVXHqZj0GSIegrWMaMRpIAldnmd36t6uP8g=">
+            <h2>London</h2>
+            <p>Capital of England, rich in history.</p>
+        </div>
+
+        <div class="card" onclick="showDetails('newyork')">
+            <img src="https://media.istockphoto.com/id/1454217037/photo/statue-of-liberty-and-new-york-city-skyline-with-manhattan-financial-district-world-trade.jpg?s=612x612&w=0&k=20&c=6V54_qVlDfo59GLEdY2W8DOjLbbHTJ9y4AnJ58a3cis=">
+            <h2>New York</h2>
+            <p>The city that never sleeps.</p>
+        </div>
+
+        <div class="card" onclick="showDetails('dubai')">
+            <img src="https://media.istockphoto.com/id/467829216/photo/dubai-marina.jpg?s=612x612&w=0&k=20&c=5KNh7wGSoP9i-UJzT-LtUfXgLHKKoBlPAK67R0LHRQY=">
+            <h2>Dubai</h2>
+            <p>Luxury city of skyscrapers.</p>
+        </div>
+
+    </div>
+
+    <button class="back-btn" onclick="goBack()">← Back</button>
+</div>
+
+<!-- DETAILS SECTION -->
+<div class="details" id="details">
+    <button class="back-btn" onclick="backToPlaces()">← Back</button>
+    <img id="detail-img">
+    <h1 id="detail-title"></h1>
+    <p id="detail-desc"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
